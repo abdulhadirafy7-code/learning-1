@@ -1,4 +1,7 @@
-# learning-1
+cd g   # learning-1
 first git repo 
-hehe
+heheh(c)he
+
+
+
 
